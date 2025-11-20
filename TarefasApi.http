@@ -1,0 +1,36 @@
+@TarefasApi_HostAddress = http://localhost:5270
+
+GET {{TarefasApi_HostAddress}}/
+Accept: application/json
+
+###
+
+GET {{TarefasApi_HostAddress}}/tarefas
+Accept: application/json
+
+###
+
+POST {{TarefasApi_HostAddress}}/tarefas
+Content-Type: application/json
+
+{
+  "nome": "Minha primeira tarefa",
+  "foiConcluida": false
+}
+
+###
+
+PUT {{TarefasApi_HostAddress}}/tarefas/1
+Content-Type: application/json
+
+{
+  "nome": "Tarefa atualizada",
+  "foiConcluida": true
+}
+
+###
+
+DELETE {{TarefasApi_HostAddress}}/tarefas/1
+Accept: application/json
+
+###
